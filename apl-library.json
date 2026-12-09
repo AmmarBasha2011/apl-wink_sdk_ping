@@ -1,20 +1,20 @@
 {
-  "name": "wink_sdk_ping",
-  "package": "wink_sdk_ping",
-  "version": "1.0.0",
-  "title": "مكتبة wink_sdk_ping — مكتبة wink_sdk_ping للغة APL للغة APL",
-  "description": "مكتبة wink_sdk_ping للغة APL. كلمات عربية للغة APL تلف حزمة wink_sdk_ping.",
-  "entry": "wink_sdk_ping_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "wink_sdk_ping"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "wink_sdk_ping"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-wink_sdk_ping"
+ "name": "wink_sdk_ping",
+ "package": "wink_sdk_ping",
+ "version": "1.0.0",
+ "title": "مكتبة wink_sdk_ping للغة APL",
+ "description": "مكتبة wink_sdk_ping للغة APL. كلمات عربية للغة APL تلف حزمة wink_sdk_ping.",
+ "entry": "wink_sdk_ping_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "wink_sdk_ping"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "wink_sdk_ping"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-wink_sdk_ping"
 }
