@@ -3,7 +3,7 @@
  "package": "wink_sdk_ping",
  "version": "1.0.0",
  "title": "مكتبة wink_sdk_ping للغة APL",
- "description": "مكتبة wink_sdk_ping للغة APL. كلمات عربية للغة APL تلف حزمة wink_sdk_ping.",
+ "description": "فحص صلاحيات واجهة Wink بأسماء عربية: الوصول والحالة.",
  "entry": "wink_sdk_ping_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
